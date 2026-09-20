@@ -8,12 +8,12 @@ assets from nekoron, yoyoyo legacy edition, renex^2, verve 8.2, and lemon (if th
 
 todo - \
  . ~~adding jtool importing support~~\
- . iwpo support
- . pausing
- . rewriting collisions to be non-solid
- . slopes and moving blocks (and maybe moving slopes)
- . add audio options 
- . rewrite file loading system 
- . fork for gm8emu support (because chris asked)
- . items
- . general refactoring because my code probably stinks
+ . iwpo support\
+ . pausing\
+ . rewriting collisions to be non-solid\
+ . slopes and moving blocks (and maybe moving slopes)\
+ . add audio options\
+ . rewrite file loading system\ 
+ . fork for gm8emu support (because chris asked)\
+ . items\
+ . general refactoring because my code probably stinks\
