@@ -16,4 +16,4 @@ todo - \
  . rewrite file loading system\ 
  . fork for gm8emu support (because chris asked)\
  . items\
- . general refactoring because my code probably stinks\
+ . general refactoring because my code probably stinks
