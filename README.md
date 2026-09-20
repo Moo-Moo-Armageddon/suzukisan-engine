@@ -13,7 +13,7 @@ todo - \
  . rewriting collisions to be non-solid\
  . slopes and moving blocks (and maybe moving slopes)\
  . add audio options\
- . rewrite file loading system\ 
+ . rewrite file loading system\
  . fork for gm8emu support (because chris asked)\
  . items\
  . general refactoring because my code probably stinks
