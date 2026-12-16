@@ -12,6 +12,7 @@ todo - \
  . pausing\
  . rewriting collisions to be non-solid\
  . slopes and moving blocks (and maybe moving slopes)\
+ . switch audio engine to dsound (when that's finished)\
  . add audio options\
  . rewrite file loading system\
  . fork for gm8emu support (because chris asked)\
